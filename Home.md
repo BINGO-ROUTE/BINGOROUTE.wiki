@@ -1,10 +1,46 @@
+# Frontend 작업 현황
 
-[[Frontend](https://www.notion.so/26998ccf34cf80a2add4fcd89b844970?pvs=21)](https://www.notion.so/26998ccf34cf80a2add4fcd89b844970?pvs=21)
+| Task name                                   | Status       | Assignee                      | Due date   | Priority | Description |
+|---------------------------------------------|--------------|-------------------------------|------------|----------|-------------|
+| 유저플로우 차트 구상                        | ✅ Done      | 솜, Minju Kim, 황민우          | 08/29/2025 | Low      | Change header text to better reflect our latest |
+| 화면설계(피그마)                            | ✅ Done      | 솜, Minju Kim, 황민우          | 09/12/2025 | Medium   | Update support documents to reflect new product |
+| 리액트 공부                                 | ✅ Done      | Minju Kim, 솜, 황민우          | 09/16/2025 | Low      | 각자 리액트로 개발 전 문법 공부하기 |
+| 회원가입일부터 AI 여행추천코스              | ⏳ Not started | 솜                           | 09/12/2025 |          |             |
+| 관광지부터 장소 정보까지                    | ⏳ Not started | Minju Kim                    | 09/12/2025 |          |             |
+| 마이페이지 / 일행들에게 일정 공유는 팝업식으로 | ⏳ Not started | 황민우                       | 09/12/2025 |          |             |
+| 여행코스 인증                               | ⏳ Not started | 솜                           | 09/12/2025 |          |             |
+| 회원 아바타를 만들어서 인증 사진 찍는 부분 | ⏳ Not started | Minju Kim                    | 09/12/2025 |          |             |
+| 인증이미지가 빙고로 추출                    | ⏳ Not started | 황민우                       | 09/12/2025 |          |             |
+| 빙고 완성 시 부분                           | ⏳ Not started | 솜                           | 09/12/2025 |          | -> 프로그램 사용 리뷰 받기(팝업으로 띄움) -> 리뷰 |
+| (비회원) 회원가입 권유 팝업                 | ⏳ Not started | Minju Kim                    | 09/12/2025 |          |             |
+| (문의사항) 대표 문의내용 상위 10개는 F&Q로 제작 | ⏳ Not started | 황민우                       | 09/12/2025 |          |             |
+| 상담 챗봇                                   | ⏳ Not started |                               |            |          |             |
 
-[[Backend](https://www.notion.so/26998ccf34cf80d7ad51f8dca44bff5f?pvs=21)](https://www.notion.so/26998ccf34cf80d7ad51f8dca44bff5f?pvs=21)
 
-[[Developement Tool](https://www.notion.so/26998ccf34cf80e6ae80dd688de83ce7?pvs=21)](https://www.notion.so/26998ccf34cf80e6ae80dd688de83ce7?pvs=21)
+----------------------------------
 
+# Backend 작업 현황
+
+| Task name                  | Status       | Assignee                                                                 | Due date                  | Priority | Description |
+|-----------------------------|--------------|--------------------------------------------------------------------------|---------------------------|----------|-------------|
+| 관광지 데이터 수집          | ✅ Done      | Gyuri Kim, Minju Kim, 솜, 준규 김, 황민우, seyoung park                   | 08/08/2025 ~ 08/27/2025   | Medium   | 여행지, 활동 관련 공개 데이터 및 크롤링, API를 통해 데이터 확보 |
+| 데이터 전처리              | ✅ Done      | Gyuri Kim, 준규 김, seyoung park                                         | 08/27/2025                | Low      | 수집한 원본 데이터를 정제(결측치 처리, 중복 제거, 필드 표준화) 외존성 제거 |
+| 추천 알고리즘 조사          | 🔄 In progress | Gyuri Kim, 준규 김, seyoung park                                         | 08/29/2025                | High     | 추천 시스템에 적용 가능한 알고리즘 |
+| 알고리즘 선정              | ⏳ Not started | Gyuri Kim, 솜, seyoung park, Minju Kim, 황민우, 준규 김                   | 09/22/2025                | High     | 추천 알고리즘 후보군 선정 |
+| 데이터 전처리 보완          | ✅ Done      | seyoung park                                                             | 09/24/2025                | Medium   | 선정한 알고리즘에 맞게 데이터 전처리 보완 |
+| 개인화 로직 개발            | ⏳ Not started |                                                                          | 10/01/2025                | High     | 나이, 선호 카테고리 등을 반영하여 개인화로직 개발 |
+| 회원 DB 화 + 데이터 DB화   | 🔄 In progress | Gyuri Kim, seyoung park                                                  |                           | Medium   | 사용자 정보 및 선호 카테고리 저장 |
+| 프론트 + 백엔드 연동        | 🔄 In progress |                                                                          |                           | High     |             |
+| 성능개선 및 추천 알고리즘 고도화 | ⏳ Not started |                                                                          |                           | Low      |             |
+| 통합 테스트 및 버그 수정    | ⏳ Not started |                                                                          |                           | Medium   |             |
+| 배포                        | ⏳ Not started |                                                                          |                           | Low      |             |
+
+
+---------------------------
+
+
+
+### Development tool 
 1. Frontend
     - **React**: 사용자 UI 구현
     - **React Router**: 페이지 라우팅
